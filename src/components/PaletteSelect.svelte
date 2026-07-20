@@ -32,7 +32,7 @@
       >
         <input
           type="color"
-          class="inset-0 cursor-pointer opacity-0 size-full"
+          class="inset-0 size-full cursor-pointer opacity-0"
           bind:value={paletteValue.color}
           aria-label={`Color picker for ${paletteValue.label}`}
         />

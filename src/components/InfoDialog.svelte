@@ -10,7 +10,7 @@
 
 <dialog
   id="info-dialog"
-  class="fixed p-5 w-dvw sm:w-125 max-w-none h-dvh max-h-none shadow-xl backdrop:bg-black/33 backdrop:backdrop-blur-[2px]"
+  class="fixed h-dvh max-h-none w-dvw max-w-none p-5 shadow-xl backdrop:bg-black/33 backdrop:backdrop-blur-[2px] sm:w-125"
 >
   <div class="flex justify-end">
     <button
@@ -21,11 +21,11 @@
   </div>
 
   <article class="space-y-6">
-    <h1 class="font-semibold text-4xl">Year in Pixels</h1>
+    <h1 class="text-4xl font-semibold">Year in Pixels</h1>
     <img alt="A preview of the app" src={preview} loading="lazy" />
 
     <section class="space-y-4">
-      <h2 class="font-semibold text-2xl">What is a Year in Pixels?</h2>
+      <h2 class="text-2xl font-semibold">What is a Year in Pixels?</h2>
       <p>
         A Year in Pixels is a beautiful way to visualize your emotions (or
         anything else you want to track) in a colorful grid. It lets you
@@ -40,10 +40,10 @@
     </section>
 
     <section class="space-y-4">
-      <h2 class="font-semibold text-2xl">Features</h2>
+      <h2 class="text-2xl font-semibold">Features</h2>
 
       <section class="space-y-2">
-        <h3 class="font-semibold text-xl">Add/Edit Colors</h3>
+        <h3 class="text-xl font-semibold">Add/Edit Colors</h3>
         <img
           alt="Customize Colors"
           src={colorPalette}
@@ -67,7 +67,7 @@
       </section>
 
       <section class="space-y-2">
-        <h3 class="font-semibold text-xl">Year Selection</h3>
+        <h3 class="text-xl font-semibold">Year Selection</h3>
         <img
           alt="Select a Year"
           src={yearSelection}
@@ -83,7 +83,7 @@
       </section>
 
       <section class="space-y-2">
-        <h3 class="font-semibold text-xl">Fill In Pixels</h3>
+        <h3 class="text-xl font-semibold">Fill In Pixels</h3>
         <img
           alt="Change the Color of a Day"
           src={colorDialog}
@@ -98,7 +98,7 @@
       </section>
 
       <section class="space-y-2">
-        <h3 class="font-semibold text-xl">Import and Export</h3>
+        <h3 class="text-xl font-semibold">Import and Export</h3>
         <img
           alt="Export as a PNG or JSON, and import JSON"
           src={importAndExport}
@@ -113,7 +113,7 @@
       </section>
 
       <section class="space-y-2">
-        <h3 class="font-semibold text-xl">Autosave</h3>
+        <h3 class="text-xl font-semibold">Autosave</h3>
         <p>
           Your data is automatically saved to your browser's
           <code>localStorage</code> and protected with the
@@ -124,7 +124,7 @@
     </section>
 
     <section class="space-y-4">
-      <h2 class="font-semibold text-2xl">Why Use a Year in Pixels Tracker?</h2>
+      <h2 class="text-2xl font-semibold">Why Use a Year in Pixels Tracker?</h2>
       <p>
         A Year in Pixels offers unique advantages for personal tracking and
         reflection:
@@ -154,7 +154,7 @@
     </section>
 
     <section class="space-y-4">
-      <h2 class="font-semibold text-2xl">Conclusion</h2>
+      <h2 class="text-2xl font-semibold">Conclusion</h2>
       <p>
         Using a Year In Pixels is just like you painting for the coming year
         through the use of colored pixels every day. You get the chance to

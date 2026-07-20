@@ -17,20 +17,20 @@
 </script>
 
 <dialog
-  class="border-2 border-graphite bg-white backdrop:bg-transparent outline-none
-        fixed [position-anchor:--selected-cell] left-[calc(anchor(left)+5px)] top-[calc(anchor(top)+5px)]"
+  class="border-graphite fixed top-[calc(anchor(top)+5px)] left-[calc(anchor(left)+5px)] border-2
+        bg-white outline-none [position-anchor:--selected-cell] backdrop:bg-transparent"
   onclick={(e) => {
     if (e.target === e.currentTarget) closeDialog();
   }}
   bind:this={dialog}
 >
   <div
-    class="grid select-none grid-cols-1 min-[350px]:grid-cols-2 sm:grid-cols-3 gap-1 p-2"
+    class="grid grid-cols-1 gap-1 p-2 select-none min-[350px]:grid-cols-2 sm:grid-cols-3"
   >
     {#each palette as paletteValue, i}
       <button
         type="button"
-        class="size-8 cursor-pointer border-2 border-graphite transition-opacity hover:opacity-75 outline-none"
+        class="border-graphite size-8 cursor-pointer border-2 transition-opacity outline-none hover:opacity-75"
         style:background-color={paletteValue.color}
         title={paletteValue.label}
         onclick={() => {
@@ -45,7 +45,7 @@
 
     <button
       type="button"
-      class="relative size-8 cursor-pointer border-2 border-graphite transition-opacity hover:opacity-75 outline-none"
+      class="border-graphite relative size-8 cursor-pointer border-2 transition-opacity outline-none hover:opacity-75"
       style:background-color="transparent"
       title="Clear"
       onclick={() => {

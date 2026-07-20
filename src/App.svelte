@@ -8,7 +8,7 @@
 <div
   class="flex min-h-screen w-screen items-center justify-center bg-stone-200 p-4"
 >
-  <div class="max-w-150 flex w-full flex-col items-center gap-2">
+  <div class="flex w-full max-w-150 flex-col items-center gap-2">
     <main
       class="text-graphite flex w-full flex-col bg-white p-4 shadow-[0_20px_40px_rgba(0,0,0,0.12)] outline outline-black/5 sm:p-8"
     >
@@ -22,7 +22,7 @@
       >
         <CalendarGrid />
         <div
-          class="sm:w-fit flex w-full flex-col items-center justify-center gap-4"
+          class="flex w-full flex-col items-center justify-center gap-4 sm:w-fit"
         >
           <PaletteSelect />
           <YearSelect />
