@@ -15,10 +15,10 @@
         title="Delete color"
         data-no-export
         onclick={() => {
-          Object.entries(entries).forEach(([key, val]) => {
+          for (const [key, val] of Object.entries(entries)) {
             if (val === i) delete entries[key];
             else if (val > i) entries[key]--;
-          });
+          }
 
           palette.splice(i, 1);
         }}
