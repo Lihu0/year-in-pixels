@@ -18,8 +18,8 @@
 </script>
 
 <dialog
-  class="border-graphite fixed top-[calc(anchor(top)+5px)] left-[calc(anchor(left)+5px)] border-2
-        bg-white outline-none [position-anchor:--selected-cell] backdrop:bg-transparent"
+  class="border-graphite fixed border-2 bg-white outline-none backdrop:bg-transparent
+        top-[calc(anchor(top)+5px)] left-[calc(anchor(left)+5px)]  [position-anchor:--selected-cell]"
   onclick={(e) => {
     if (e.target === e.currentTarget) selectedCell = null;
   }}
@@ -32,7 +32,7 @@
       <button
         type="button"
         class="border-graphite size-8 cursor-pointer border-2 transition-opacity outline-none hover:opacity-75"
-        style:background-color={paletteValue.color}
+        style:background={paletteValue.color}
         title={paletteValue.label}
         onclick={() => {
           entries[selectedCell!] = i;
@@ -47,7 +47,7 @@
     <button
       type="button"
       class="border-graphite relative size-8 cursor-pointer border-2 transition-opacity outline-none hover:opacity-75"
-      style:background-color="transparent"
+      style:background="transparent"
       title="Clear"
       onclick={() => {
         delete entries[selectedCell!];
