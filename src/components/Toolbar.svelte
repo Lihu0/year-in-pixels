@@ -58,10 +58,8 @@
           palette.length = 0;
           palette.push(...content.palette); // Only mutate palette since it's an import
 
-          Object.keys(entries).forEach((key) => delete entries[key]);
-          Object.keys(content.entries).forEach(
-            (key) => (entries[key] = content.entries[key]),
-          ); // Only mutate entries since it's an import
+          for (const key of Object.keys(entries)) delete entries[key];
+          Object.assign(entries, content.entries); // Only mutate entries since it's an import
         } catch (error) {
           alert(`Error reading file: ${error}`);
         }
