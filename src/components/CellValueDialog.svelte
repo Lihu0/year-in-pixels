@@ -2,9 +2,10 @@
   import { entries, palette } from "../lib/state.svelte";
 
   let {
-    selectedCell,
-    closeDialog,
-  }: { selectedCell: string | null; closeDialog: () => void } = $props();
+    selectedCell = $bindable(null),
+  }: {
+    selectedCell: string | null;
+  } = $props();
 
   let dialog: HTMLDialogElement;
 
@@ -20,7 +21,7 @@
   class="border-graphite fixed top-[calc(anchor(top)+5px)] left-[calc(anchor(left)+5px)] border-2
         bg-white outline-none [position-anchor:--selected-cell] backdrop:bg-transparent"
   onclick={(e) => {
-    if (e.target === e.currentTarget) closeDialog();
+    if (e.target === e.currentTarget) selectedCell = null;
   }}
   bind:this={dialog}
 >
@@ -35,7 +36,7 @@
         title={paletteValue.label}
         onclick={() => {
           entries[selectedCell!] = i;
-          closeDialog();
+          selectedCell = null;
 
           if (Object.keys(entries).length >= 7)
             void navigator.storage.persist();
@@ -50,7 +51,7 @@
       title="Clear"
       onclick={() => {
         delete entries[selectedCell!];
-        closeDialog();
+        selectedCell = null;
       }}
     >
       <svg class="absolute inset-0 size-full">

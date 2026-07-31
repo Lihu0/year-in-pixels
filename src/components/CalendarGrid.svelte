@@ -12,10 +12,6 @@
     ), // Day 0 of next month = last day of current month
   );
 
-  function closeDialog() {
-    selectedCell = null;
-  }
-
   let selectedCell = $state<string | null>(null);
 </script>
 
@@ -59,4 +55,4 @@
   </tbody>
 </table>
 
-<CellValueDialog {selectedCell} {closeDialog} />
+<CellValueDialog bind:selectedCell />
