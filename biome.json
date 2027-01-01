@@ -19,29 +19,29 @@
 		"rules": {
 			"preset": "recommended",
 			"nursery": {
-        "useTailwindSortedClasses": {
-          "level": "warn",
-          "fix": "safe"
-        }
-      }
+				"useTailwindSortedClasses": {
+					"level": "warn",
+					"fix": "safe"
+				}
+			}
 		}
 	},
 	"html": {
-    "experimentalFullSupportEnabled": true,
-    "formatter": {
-      "indentScriptAndStyle": true
-    }
-  },
-  "css": {
-    "parser": {
-      "tailwindDirectives": true
-    }
-  },
+		"experimentalFullSupportEnabled": true,
+		"formatter": {
+			"indentScriptAndStyle": true
+		}
+	},
+	"css": {
+		"parser": {
+			"tailwindDirectives": true
+		}
+	},
 	"javascript": {
 		"formatter": {
 			"quoteStyle": "single",
-      "trailingCommas": "all",
-      "semicolons": "always"
+			"trailingCommas": "all",
+			"semicolons": "always"
 		}
 	},
 	"assist": {

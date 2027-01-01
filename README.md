@@ -38,14 +38,17 @@ Before running or developing this project, ensure the following are installed:
 ### Installing
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/Lihu0/year-in-pixels.git
    ```
 2. Navigate into the project directory:
+
    ```bash
    cd year-in-pixels
    ```
 3. Install dependencies:
+
    ```bash
    npm install # npm
    pnpm install # pnpm
