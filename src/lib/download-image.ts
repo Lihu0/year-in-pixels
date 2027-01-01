@@ -15,7 +15,8 @@ export async function downloadImage() {
 		filter: (el) => {
 			if (!(el instanceof Element)) {
 				return true;
-			} else if (el.hasAttribute('data-no-export')) {
+			}
+			if (el.hasAttribute('data-no-export')) {
 				return false;
 			}
 			return true;
