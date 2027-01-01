@@ -15,6 +15,7 @@
 	<div class="flex justify-end">
 		<button
 			class="cursor-pointer text-gray-400 hover:text-gray-600"
+			type="button"
 			commandfor="info-dialog"
 			command="close"
 		>

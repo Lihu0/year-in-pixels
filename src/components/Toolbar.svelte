@@ -95,6 +95,7 @@
 	<button
 		class="cursor-pointer"
 		title="Information"
+		type="button"
 		aria-label="Information"
 		command="show-modal"
 		commandfor="info-dialog"
@@ -114,14 +115,27 @@
 		class="cursor-pointer"
 		title="Download as image"
 		aria-label="Download as image"
+		type="button"
 		onclick={downloadImage}
 	>
 		<ImageDown />
 	</button>
-	<button class="cursor-pointer" title="Import JSON" aria-label="Import JSON" onclick={importData}>
+	<button
+		class="cursor-pointer"
+		title="Import JSON"
+		aria-label="Import JSON"
+		type="button"
+		onclick={importData}
+	>
 		<FileUp />
 	</button>
-	<button class="cursor-pointer" title="Export JSON" aria-label="Export JSON" onclick={exportData}>
+	<button
+		class="cursor-pointer"
+		title="Export JSON"
+		aria-label="Export JSON"
+		type="button"
+		onclick={exportData}
+	>
 		<FileDown />
 	</button>
 </div>

@@ -14,6 +14,7 @@
 				class="opacity-40 hover:opacity-100"
 				title="Delete color"
 				data-no-export
+				type="button"
 				onclick={() => {
 					for (const [key, val] of Object.entries(entries)) {
 						if (val === i) delete entries[key];
@@ -39,9 +40,7 @@
 			</label>
 
 			<span
-				role="textbox"
-				contenteditable
-				aria-label={`Color label for ${paletteValue.label}`}
+				contenteditable="plaintext-only"
 				bind:innerText={paletteValue.label}
 				class="py-1.5 text-sm underline underline-offset-[3px] sm:text-base"
 			></span>
@@ -52,6 +51,7 @@
 		class="flex cursor-pointer items-center gap-2 text-sm opacity-40 hover:opacity-100 sm:text-base"
 		title="Add color"
 		data-no-export
+		type="button"
 		onclick={() => {
 			palette.push({ label: 'New Color', color: '#000000' });
 		}}

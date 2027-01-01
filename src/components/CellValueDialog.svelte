@@ -32,6 +32,7 @@
 				style:background={paletteValue.color}
 				title={paletteValue.label}
 				onclick={() => {
+					// biome-ignore lint/style/noNonNullAssertion: selectedCell is guaranteed exist, since the dialog is only open when a cell is selected
 					entries[selectedCell!] = i;
 					selectedCell = null;
 
@@ -46,11 +47,12 @@
 			style:background="transparent"
 			title="Clear"
 			onclick={() => {
+				// biome-ignore lint/style/noNonNullAssertion: selectedCell is guaranteed exist, since the dialog is only open when a cell is selected
 				delete entries[selectedCell!];
 				selectedCell = null;
 			}}
 		>
-			<svg class="absolute inset-0 size-full">
+			<svg class="absolute inset-0 size-full" aria-hidden="true">
 				<line x1="0" y1="0" x2="100%" y2="100%" stroke="red" stroke-width="2"></line>
 			</svg>
 		</button>
