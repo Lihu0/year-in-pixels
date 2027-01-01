@@ -1,38 +1,35 @@
 import { entries, palette } from './state.svelte';
 
-export function importData() {
+export async function importData() {
 	const input = document.createElement('input');
 	input.type = 'file';
 	input.accept = '.json';
 
-	input.onchange = () => {
-		const file = input.files?.[0];
-		if (!file) return;
+	const file = await new Promise<File | null>((resolve) => {
+		input.onchange = () => resolve(input.files?.[0] ?? null);
+		input.oncancel = () => resolve(null);
 
-		const reader = new FileReader();
-		reader.onload = (e) => {
-			try {
-				const content = JSON.parse(String(e.target?.result));
+		input.click();
+	});
 
-				if (!content.palette || !content.entries) {
-					alert('Invalid file format. Expected keys: palette, entries');
-					return;
-				}
+	if (!file) return;
 
-				palette.length = 0;
-				palette.push(...content.palette); // Only mutate palette since it's imported
+	try {
+		const content = JSON.parse(await file.text());
 
-				for (const key of Object.keys(entries)) delete entries[key];
-				Object.assign(entries, content.entries); // Only mutate entries since it's imported
-			} catch (error) {
-				alert(`Error reading file: ${error}`);
-			}
-		};
+		if (!Array.isArray(content.palette) || !content.entries) {
+			throw new Error('Invalid file format.');
+		}
 
-		reader.readAsText(file);
-	};
+		palette.splice(0, palette.length, ...content.palette);
 
-	input.click();
+		for (const key of Object.keys(entries)) {
+			delete entries[key];
+		}
+		Object.assign(entries, content.entries);
+	} catch (error) {
+		alert(`Error importing file: ${error}`);
+	}
 }
 
 export function exportData() {
