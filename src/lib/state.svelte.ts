@@ -1,4 +1,4 @@
-function createPersistentState<T>(key: string, initial: T) {
+function createPersistentState<T extends object>(key: string, initial: T) {
   let parsed = initial;
 
   const raw = localStorage.getItem(key);
