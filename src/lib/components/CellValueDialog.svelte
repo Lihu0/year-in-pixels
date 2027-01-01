@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { entries, palette } from '../lib/state.svelte';
+	import { entries, palette } from '../state.svelte';
 
 	let {
 		selectedCell = $bindable(null),

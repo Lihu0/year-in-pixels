@@ -1,7 +1,7 @@
 <script lang="ts">
 	import ChevronDown from '@lucide/svelte/icons/chevron-down';
 
-	import { entries, year } from '../lib/state.svelte';
+	import { entries, year } from '../state.svelte';
 
 	const years = Array.from(
 		new Set([...Object.keys(entries).map((d) => Number(d.slice(0, 4))), new Date().getFullYear()]),

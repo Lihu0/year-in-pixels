@@ -2,7 +2,7 @@
 	import SquarePlus from '@lucide/svelte/icons/square-plus';
 	import X from '@lucide/svelte/icons/x';
 
-	import { entries, palette } from '../lib/state.svelte';
+	import { entries, palette } from '../state.svelte';
 </script>
 
 <div

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { entries, palette, year } from '../lib/state.svelte';
+	import { entries, palette, year } from '../state.svelte';
 
 	import CellValueDialog from './CellValueDialog.svelte';
 

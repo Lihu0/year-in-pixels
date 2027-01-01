@@ -1,8 +1,8 @@
 <script lang="ts">
-	import CalendarGrid from './components/CalendarGrid.svelte';
-	import PaletteSelect from './components/PaletteSelect.svelte';
-	import Toolbar from './components/Toolbar.svelte';
-	import YearSelect from './components/YearSelect.svelte';
+	import CalendarGrid from './lib/components/CalendarGrid.svelte';
+	import PaletteSelect from './lib/components/PaletteSelect.svelte';
+	import Toolbar from './lib/components/Toolbar.svelte';
+	import YearSelect from './lib/components/YearSelect.svelte';
 </script>
 
 <div class="flex min-h-screen w-screen items-center justify-center bg-stone-200 p-4">
