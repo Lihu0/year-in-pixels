@@ -3,9 +3,12 @@
 
 	import { entries, year } from '../state.svelte';
 
-	const years = Array.from(
-		new Set([...Object.keys(entries).map((d) => Number(d.slice(0, 4))), new Date().getFullYear()]),
-	).sort((a, b) => a - b);
+	const years = [
+		...new Set([
+			...Object.keys(entries).map((date) => Number(date.slice(0, 4))),
+			Temporal.Now.plainDateISO().year,
+		]),
+	].sort((a, b) => a - b);
 </script>
 
 <div class="flex flex-col items-center gap-1">

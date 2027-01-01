@@ -28,5 +28,5 @@ export const palette = createPersistentState<{ color: string; label: string }[]>
 ]);
 
 export const year = $state({
-	value: new Date().getFullYear(),
+	value: Temporal.Now.plainDateISO().year,
 });
