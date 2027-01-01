@@ -1,15 +1,12 @@
 <script lang="ts">
-	import { toPng } from 'html-to-image';
-
 	import FileDown from '@lucide/svelte/icons/file-down';
 	import FileUp from '@lucide/svelte/icons/file-up';
 	import FolderGit2 from '@lucide/svelte/icons/folder-git-2';
 	import ImageDown from '@lucide/svelte/icons/image-down';
 	import Info from '@lucide/svelte/icons/info';
-
-	import InfoDialog from './InfoDialog.svelte';
-
+	import { toPng } from 'html-to-image';
 	import { entries, palette } from '../lib/state.svelte';
+	import InfoDialog from './InfoDialog.svelte';
 
 	async function downloadImage() {
 		await document.fonts.ready;

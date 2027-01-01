@@ -18,7 +18,7 @@
 </script>
 
 <dialog
-	class="border-graphite fixed border-2 bg-white outline-none backdrop:bg-transparent top-[calc(anchor(top)+5px)] left-[calc(anchor(left)+5px)] [position-anchor:--selected-cell]"
+	class="border-graphite fixed top-[calc(anchor(top)+5px)] left-[calc(anchor(left)+5px)] border-2 bg-white outline-none [position-anchor:--selected-cell] backdrop:bg-transparent"
 	onclick={(e) => {
 		if (e.target === e.currentTarget) selectedCell = null;
 	}}
