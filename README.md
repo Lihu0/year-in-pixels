@@ -20,7 +20,7 @@ An online journaling tool that uses colors to track your feelings throughout the
 - Language: TypeScript
 - UI Icons: Lucide
 - Other Utilities: html-to-image
-- Code Formatting: Prettier + prettier-plugin-svelte + prettier-plugin-tailwindcss
+- Code Formatting & Linting: Biome
 - Build System: Vite
 
 ## Running locally
