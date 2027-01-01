@@ -19,7 +19,7 @@ export async function importData() {
 	try {
 		const content = JSON.parse(await file.text());
 
-		if (!Array.isArray(content.palette) || !content.entries) {
+		if (!(Array.isArray(content.palette) && content.entries)) {
 			throw new Error('Invalid file format.');
 		}
 
@@ -36,8 +36,8 @@ export async function importData() {
 
 export function exportData() {
 	const data = {
-		palette: palette,
-		entries: entries,
+		palette,
+		entries,
 	};
 
 	try {
