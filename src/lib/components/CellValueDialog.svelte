@@ -14,10 +14,10 @@
 			return;
 		}
 
-		if (selectedCell !== null) {
-			dialog.showModal();
-		} else {
+		if (selectedCell === null) {
 			dialog.close();
+		} else {
+			dialog.showModal();
 		}
 	});
 </script>
