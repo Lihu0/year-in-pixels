@@ -1,6 +1,6 @@
 # Year in Pixels
 
-<img src="./src/assets/preview.avif" alt="Preview" width="50%" />
+<img src="./src/assets/preview.avif" alt="Preview" width="50%">
 
 An online journaling tool that uses colors to track your feelings throughout the year. It lets you condense an entire day into a single pixel. By the end of the year, you get a vibrant grid summarizing your entire year.
 
@@ -42,11 +42,13 @@ Before running or developing this project, ensure the following are installed:
    ```bash
    git clone https://github.com/Lihu0/year-in-pixels.git
    ```
+
 2. Navigate into the project directory:
 
    ```bash
    cd year-in-pixels
    ```
+
 3. Install dependencies:
 
    ```bash
