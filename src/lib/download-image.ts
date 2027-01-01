@@ -13,8 +13,11 @@ export async function downloadImage() {
 		cacheBust: true,
 		pixelRatio: 2,
 		filter: (el) => {
-			if (!(el instanceof Element)) return true;
-			if (el.hasAttribute('data-no-export')) return false;
+			if (!(el instanceof Element)) {
+				return true;
+			} else if (el.hasAttribute('data-no-export')) {
+				return false;
+			}
 			return true;
 		},
 	});

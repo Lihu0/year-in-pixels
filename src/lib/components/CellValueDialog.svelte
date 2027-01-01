@@ -10,18 +10,21 @@
 	let dialog: HTMLDialogElement;
 
 	$effect(() => {
-		if (!dialog) return;
+		if (!dialog) {
+			return;
+		}
 
-		if (selectedCell !== null && !dialog.open) dialog.showModal();
-		if (selectedCell === null && dialog.open) dialog.close();
+		if (selectedCell !== null) {
+			dialog.showModal();
+		} else {
+			dialog.close();
+		}
 	});
 </script>
 
 <dialog
 	class="border-graphite fixed top-[calc(anchor(top)+5px)] left-[calc(anchor(left)+5px)] border-2 bg-white outline-none [position-anchor:--selected-cell] backdrop:bg-transparent"
-	onclick={(e) => {
-		if (e.target === e.currentTarget) selectedCell = null;
-	}}
+	closedby="any"
 	bind:this={dialog}
 >
 	<div class="grid grid-cols-1 gap-1 p-2 select-none min-[350px]:grid-cols-2 sm:grid-cols-3">
@@ -36,7 +39,9 @@
 					entries[selectedCell!] = i;
 					selectedCell = null;
 
-					if (Object.keys(entries).length >= 7) void navigator.storage.persist();
+					if (Object.keys(entries).length >= 7) {
+						void navigator.storage.persist();
+					}
 				}}
 			></button>
 		{/each}

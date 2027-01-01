@@ -12,7 +12,9 @@ export async function importData() {
 		input.click();
 	});
 
-	if (!file) return;
+	if (!file) {
+		return;
+	}
 
 	try {
 		const content = JSON.parse(await file.text());

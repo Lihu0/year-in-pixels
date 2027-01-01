@@ -2,7 +2,9 @@ function createPersistentState<T extends object>(key: string, initial: T) {
 	let parsed = initial;
 
 	const raw = localStorage.getItem(key);
-	if (raw !== null) parsed = JSON.parse(raw) as T;
+	if (raw !== null) {
+		parsed = JSON.parse(raw) as T;
+	}
 
 	const value = $state<T>(parsed);
 

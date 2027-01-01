@@ -17,8 +17,11 @@
 				type="button"
 				onclick={() => {
 					for (const [key, val] of Object.entries(entries)) {
-						if (val === i) delete entries[key];
-						else if (val > i) entries[key]--;
+						if (val === i) {
+							delete entries[key];
+						} else if (val > i) {
+							entries[key]--;
+						}
 					}
 
 					palette.splice(i, 1);
